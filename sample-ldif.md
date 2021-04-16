@@ -41,8 +41,8 @@ Bellow commands are based on the **default settings** used in the [deploy_openld
 Bellow commands are based on the **default variable settings** used in the [deploy_openldap.sh](https://github.com/ricniew/deploy-openldap-on-ocp/blob/master/openldap/deploy_openldap.sh) script:
 
     # - list groups
-    ldapsearch -LLL -x -H ldap:// -D "cn=admin,dc=example,dc=com" -w passw0rd -b "dc=example,dc=com" "(memberOf=cn=support,ou=groups,dc=example,dc=com)" dn | grep dn
+    ldapsearch -LLL -x -H ldap://openldap.openldap:389 -D "cn=admin,dc=example,dc=com" -w passw0rd -b "dc=example,dc=com" "(memberOf=cn=support,ou=groups,dc=example,dc=com)" dn | grep dn
     # - list objects and limit output to 10 rows
-    ldapsearch -LLL -x -H ldap://worker0.norway.cp.fyre.ibm.com:30389 -D "cn=admin,dc=example,dc=com" -w passw0rd -b "dc=example,dc=com" "objectclass=*" 1.1 -z 10
+    ldapsearch -LLL -x -H ldap://openldap.openldap:389 -D "cn=admin,dc=example,dc=com" -w passw0rd -b "dc=example,dc=com" "objectclass=*" 1.1 -z 10
     # - Change users password
     ldappasswd -D "cn=admin,dc=example,dc=com" -w passw0rd -s welcome123  -x "uid=richard,ou=users,dc=example,dc=com"
