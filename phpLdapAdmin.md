@@ -20,11 +20,10 @@ Hence, based on the defaults used during OpenLDAP and phpLDAPAdmin deployment:
 
 ## 2. Login
 
-<img src="https://github.com/ricniew/deploy-openldap-on-ocp/blob/master/openldap/images/phpLDAPAdmin-url.png" width="70%"  />
-
+<img src="https://github.com/ricniew/deploy-openldap-on-ocp//master/openldap/images/phpLDAPAdmin-url.png" width="70%"  />
 <img src="https://github.com/ricniew/deploy-openldap-on-ocp/blob/master/openldap/images/phpLDAPAdmin-login.png" width="70%"  />
 
-If you did import the [samle LDIFF file](/https://github.om/ricniew/deploy-openldap-on-ocp/wiki/sample-ldif), either using the phpLDAPadmin tool or using `ldapadd `command you will see the following groups and users based on the Opendldap deployment defaults:
+If you did import the [samle LDIFF file](/https://github.com/ricniew/deploy-openldap-on-ocp/wiki/sample-ldif), either using the phpLDAPadmin tool or using `ldapadd `command you will see the following groups and users based on the Opendldap deployment defaults:
 
 <img src="https://github.com/ricniew/deploy-openldap-on-ocp/blob/master/openldap/images/phpLDAPAdmin-after-login.png" width="85%"  />
 
